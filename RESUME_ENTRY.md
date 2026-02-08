@@ -1,6 +1,6 @@
 # Resume Project Entry
 
-## Copy-Paste Ready Format
+
 
 ### Age Group Classification Using Facial Features | Python, OpenCV, Scikit-learn
 
